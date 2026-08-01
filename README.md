@@ -1,24 +1,33 @@
 # MBA Engenharia de Software - USP/Esalq
 
-Repositório pessoal para armazenar códigos, exercícios e materiais práticos das aulas do MBA em Engenharia de Software da USP/Esalq.
+Repositorio pessoal para armazenar codigos, exercicios e materiais praticos das aulas do MBA em Engenharia de Software da USP/Esalq.
 
 ## Estrutura
 
 ```text
 .
-├── aula-clean-arch/
-│   ├── aula/          # Código utilizado durante a aula
-│   └── referencial/   # Código de referência finalizado
-└── README.md
++-- aula-clean-arch/
+|   +-- aula/
+|   +-- referencial/
++-- aula-ddd/
+|   +-- aula/
+|   +-- referencial/
++-- aula-paradigmas/
+|   +-- aula/
+|   +-- referencial/
++-- .gitignore
++-- README.md
 ```
 
 ## Aulas
 
-- `aula-clean-arch`: exemplos e exercícios de Arquitetura Limpa (Clean Architecture), com ambientes baseados em Python e Docker Compose.
+- `aula-clean-arch`: exemplos e exercicios de Arquitetura Limpa (Clean Architecture), com Python e Docker Compose.
+- `aula-ddd`: exemplos de Domain-Driven Design, incluindo Value Objects, modelo de dominio e camada anticorrupcao.
+- `aula-paradigmas`: exemplos de paradigmas de programacao imperativo, procedural, estruturado, orientado a objetos, funcional, logico, concorrente, declarativo e reativo.
 
 ## Como usar
 
-Cada pasta de aula pode ter instruções próprias em seu respectivo `README` ou `readme.md`.
+Cada pasta de aula possui instrucoes proprias em seu respectivo `README.md` ou `readme.md`.
 
 Para projetos com Docker Compose, entre na pasta correspondente e execute:
 
@@ -32,6 +41,10 @@ Para encerrar os containers:
 docker compose down
 ```
 
-## Observações
+## Git
 
-Este repositório é destinado a estudo e acompanhamento das aulas. Códigos de referência, experimentos e anotações podem evoluir conforme o andamento do curso.
+Este repositorio deve ter apenas um controle Git: o `.git` da raiz. As pastas das aulas sao diretorios comuns dentro deste repositorio unico.
+
+## Observacoes
+
+Este repositorio e destinado a estudo e acompanhamento das aulas. Codigos de referencia, experimentos e anotacoes podem evoluir conforme o andamento do curso.
