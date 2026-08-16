@@ -55,3 +55,7 @@ desktop.ini
 
 # Notebook checkpoints
 .ipynb_checkpoints/
+
+# Material referencial
+referencial/
+*.pdf
